@@ -1,0 +1,30 @@
+[2026-03-19 11:39:53] local.INFO: Admin logged in {"username":"admin","ip":"127.0.0.1"} 
+[2026-03-19 11:43:19] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/students","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 11:44:00] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/students","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 11:46:39] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/50","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 11:47:39] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 11:48:16] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/9","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 15:57:20] local.INFO: Admin logged in {"username":"admin","ip":"127.0.0.1"} 
+[2026-03-19 16:00:33] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/students","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:03:16] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/12","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:05:02] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:05:08] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:05:24] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:06:28] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:06:45] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:06:47] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:08:48] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/5","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:08:56] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/7","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:10:22] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/9","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:10:43] local.INFO: Admin action {"method":"PATCH","url":"http://127.0.0.1:8000/grades/79","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:12:07] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:12:27] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:12:32] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:13:31] local.INFO: Admin logged out {"username":"admin"} 
+[2026-03-19 16:23:04] local.INFO: Admin logged in {"username":"admin","ip":"127.0.0.1"} 
+[2026-03-19 16:32:42] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/1","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:33:04] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/8","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:33:35] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/3","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:33:58] local.INFO: Admin action {"method":"POST","url":"http://127.0.0.1:8000/attendance/mark-all","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:34:22] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/5","ip":"127.0.0.1","admin":"admin","status":302} 
+[2026-03-19 16:34:36] local.INFO: Admin action {"method":"DELETE","url":"http://127.0.0.1:8000/students/9","ip":"127.0.0.1","admin":"admin","status":302} 
